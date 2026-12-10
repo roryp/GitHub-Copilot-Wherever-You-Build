@@ -1,0 +1,1042 @@
+{
+  "schemaVersion": 2,
+  "id": "c071e626-abff-4c8a-89e9-1917d232a60f",
+  "name": "GitHub Copilot - Wherever You Build (corrected cut)",
+  "createdAt": "2026-12-10T12:40:24Z",
+  "modifiedAt": "2026-12-10T12:40:24Z",
+  "lastOpenedAt": "2026-12-10T12:40:24Z",
+  "app": {
+    "platform": "windows",
+    "version": "2.4.1.0"
+  },
+  "keepSources": false,
+  "sources": {
+    "screen": {
+      "file": "01-Opening.mp4",
+      "width": 1920,
+      "height": 1080,
+      "frameRate": 30,
+      "duration": 6.0,
+      "external": false,
+      "rotationDegrees": 0
+    },
+    "camera": null,
+    "events": null
+  },
+  "mediaSources": [
+    {
+      "id": "e78317d1-6353-45a9-a524-f0d6e6483745",
+      "kind": "flatVideo",
+      "sources": {
+        "screen": {
+          "file": "01-Opening.mp4",
+          "width": 1920,
+          "height": 1080,
+          "frameRate": 30,
+          "duration": 6.0,
+          "external": false,
+          "rotationDegrees": 0
+        },
+        "camera": null,
+        "events": null
+      }
+    },
+    {
+      "id": "80077587-56b3-46d2-aa7c-d37c1fb1f9cd",
+      "kind": "flatVideo",
+      "sources": {
+        "screen": {
+          "file": "02-Fusion.mp4",
+          "width": 1920,
+          "height": 1080,
+          "frameRate": 30,
+          "duration": 11.0,
+          "external": false,
+          "rotationDegrees": 0
+        },
+        "camera": null,
+        "events": null
+      }
+    },
+    {
+      "id": "7e0bf577-8b36-4bcc-9192-744e66d700f6",
+      "kind": "flatVideo",
+      "sources": {
+        "screen": {
+          "file": "03-Customizations.mp4",
+          "width": 1920,
+          "height": 1080,
+          "frameRate": 30,
+          "duration": 8.0,
+          "external": false,
+          "rotationDegrees": 0
+        },
+        "camera": null,
+        "events": null
+      }
+    },
+    {
+      "id": "ffcb3fcd-c9f6-45bd-b25f-fc966594d1fe",
+      "kind": "flatVideo",
+      "sources": {
+        "screen": {
+          "file": "04-Session-Continuity.mp4",
+          "width": 1920,
+          "height": 1080,
+          "frameRate": 30,
+          "duration": 8.0,
+          "external": false,
+          "rotationDegrees": 0
+        },
+        "camera": null,
+        "events": null
+      }
+    },
+    {
+      "id": "67eaf178-a37d-40c5-a5ef-307a8557fc71",
+      "kind": "flatVideo",
+      "sources": {
+        "screen": {
+          "file": "05-Eclipse.mp4",
+          "width": 1920,
+          "height": 1080,
+          "frameRate": 30,
+          "duration": 4.266666666666667,
+          "external": false,
+          "rotationDegrees": 0
+        },
+        "camera": null,
+        "events": null
+      }
+    },
+    {
+      "id": "425f28cd-69a6-4f6f-84a3-b96c47de52d4",
+      "kind": "flatVideo",
+      "sources": {
+        "screen": {
+          "file": "06-Xcode.mp4",
+          "width": 1920,
+          "height": 1080,
+          "frameRate": 30,
+          "duration": 8.366666666666667,
+          "external": false,
+          "rotationDegrees": 0
+        },
+        "camera": null,
+        "events": null
+      }
+    },
+    {
+      "id": "8c6329bd-d4c4-4e8e-b531-cfa1374bc7f8",
+      "kind": "flatVideo",
+      "sources": {
+        "screen": {
+          "file": "07-Browser-Use.mp4",
+          "width": 1920,
+          "height": 1080,
+          "frameRate": 30,
+          "duration": 8.366666666666667,
+          "external": false,
+          "rotationDegrees": 0
+        },
+        "camera": null,
+        "events": null
+      }
+    },
+    {
+      "id": "a9de39cd-490f-4ed6-9813-0bec401a6a90",
+      "kind": "flatVideo",
+      "sources": {
+        "screen": {
+          "file": "08-Closing.mp4",
+          "width": 1920,
+          "height": 1080,
+          "frameRate": 30,
+          "duration": 6.0,
+          "external": false,
+          "rotationDegrees": 0
+        },
+        "camera": null,
+        "events": null
+      }
+    }
+  ],
+  "timeline": {
+    "clips": [
+      {
+        "id": "c50428eb-d304-44ff-b870-d950f985bb13",
+        "sourceId": "e78317d1-6353-45a9-a524-f0d6e6483745",
+        "name": "Opening",
+        "segmentId": "segment-4f1b3b5c-fd46-428a-8645-d2098b54969e",
+        "takeId": "take-9ac36945-06d6-41db-8c01-628e4d80173f",
+        "sourceStart": 0,
+        "sourceEnd": 6.0,
+        "edits": {
+          "trimStart": 0,
+          "trimEnd": null,
+          "cuts": [],
+          "speed": []
+        },
+        "screen": {
+          "cornerRadius": 0,
+          "shadow": 0,
+          "crop": null
+        },
+        "camera": {
+          "shape": "circle",
+          "cornerRadius": 0.12,
+          "mirror": true,
+          "borderWidth": 0,
+          "borderColor": "#FFFFFF",
+          "shadow": 0.35,
+          "crop": null,
+          "cutout": "none"
+        },
+        "scenes": [
+          {
+            "start": 0,
+            "layout": "screen",
+            "bubble": {
+              "anchor": "bottomRight",
+              "size": 0.24,
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "split": {
+              "cameraSide": "trailing",
+              "cameraFraction": 0.3
+            },
+            "transition": {
+              "kind": "cut",
+              "duration": 0.35
+            }
+          }
+        ],
+        "zooms": [],
+        "audio": {
+          "muted": false,
+          "volume": 1,
+          "systemVolume": 1,
+          "microphoneVolume": 1
+        },
+        "overlays": {
+          "clicks": {
+            "enabled": true,
+            "color": "#0A84FF",
+            "size": 40,
+            "strokeWidth": 3,
+            "opacity": 0.85,
+            "duration": 0.45
+          },
+          "branding": false,
+          "annotations": [],
+          "captions": {
+            "enabled": false,
+            "size": "medium",
+            "position": "bottom",
+            "appearance": "classicOutline"
+          }
+        },
+        "captions": {
+          "cues": []
+        }
+      },
+      {
+        "id": "f8f4de82-7b77-4fd6-8bff-48c30e10bf06",
+        "sourceId": "80077587-56b3-46d2-aa7c-d37c1fb1f9cd",
+        "name": "Copilot Fusion",
+        "segmentId": "segment-c7813f38-1ad9-47d6-9bd3-70e4e4fcec9d",
+        "takeId": "take-399c63f5-b6ef-490a-88ea-f2688f498f4c",
+        "sourceStart": 0,
+        "sourceEnd": 11.0,
+        "edits": {
+          "trimStart": 0,
+          "trimEnd": null,
+          "cuts": [],
+          "speed": []
+        },
+        "screen": {
+          "cornerRadius": 0,
+          "shadow": 0,
+          "crop": null
+        },
+        "camera": {
+          "shape": "circle",
+          "cornerRadius": 0.12,
+          "mirror": true,
+          "borderWidth": 0,
+          "borderColor": "#FFFFFF",
+          "shadow": 0.35,
+          "crop": null,
+          "cutout": "none"
+        },
+        "scenes": [
+          {
+            "start": 0,
+            "layout": "screen",
+            "bubble": {
+              "anchor": "bottomRight",
+              "size": 0.24,
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "split": {
+              "cameraSide": "trailing",
+              "cameraFraction": 0.3
+            },
+            "transition": {
+              "kind": "cut",
+              "duration": 0.35
+            }
+          }
+        ],
+        "zooms": [],
+        "audio": {
+          "muted": false,
+          "volume": 1,
+          "systemVolume": 1,
+          "microphoneVolume": 1
+        },
+        "overlays": {
+          "clicks": {
+            "enabled": true,
+            "color": "#0A84FF",
+            "size": 40,
+            "strokeWidth": 3,
+            "opacity": 0.85,
+            "duration": 0.45
+          },
+          "branding": false,
+          "annotations": [],
+          "captions": {
+            "enabled": false,
+            "size": "medium",
+            "position": "bottom",
+            "appearance": "classicOutline"
+          }
+        },
+        "captions": {
+          "cues": []
+        }
+      },
+      {
+        "id": "98eddf9f-9f58-465a-94cc-8625f8c122a5",
+        "sourceId": "7e0bf577-8b36-4bcc-9192-744e66d700f6",
+        "name": "Agent customization",
+        "segmentId": "segment-87bd1849-3d3a-4450-a944-cda64c109035",
+        "takeId": "take-49519076-5647-4bf8-a174-de17a9c56c58",
+        "sourceStart": 0,
+        "sourceEnd": 8.0,
+        "edits": {
+          "trimStart": 0,
+          "trimEnd": null,
+          "cuts": [],
+          "speed": []
+        },
+        "screen": {
+          "cornerRadius": 0,
+          "shadow": 0,
+          "crop": null
+        },
+        "camera": {
+          "shape": "circle",
+          "cornerRadius": 0.12,
+          "mirror": true,
+          "borderWidth": 0,
+          "borderColor": "#FFFFFF",
+          "shadow": 0.35,
+          "crop": null,
+          "cutout": "none"
+        },
+        "scenes": [
+          {
+            "start": 0,
+            "layout": "screen",
+            "bubble": {
+              "anchor": "bottomRight",
+              "size": 0.24,
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "split": {
+              "cameraSide": "trailing",
+              "cameraFraction": 0.3
+            },
+            "transition": {
+              "kind": "cut",
+              "duration": 0.35
+            }
+          }
+        ],
+        "zooms": [],
+        "audio": {
+          "muted": false,
+          "volume": 1,
+          "systemVolume": 1,
+          "microphoneVolume": 1
+        },
+        "overlays": {
+          "clicks": {
+            "enabled": true,
+            "color": "#0A84FF",
+            "size": 40,
+            "strokeWidth": 3,
+            "opacity": 0.85,
+            "duration": 0.45
+          },
+          "branding": false,
+          "annotations": [],
+          "captions": {
+            "enabled": false,
+            "size": "medium",
+            "position": "bottom",
+            "appearance": "classicOutline"
+          }
+        },
+        "captions": {
+          "cues": []
+        }
+      },
+      {
+        "id": "0a53e22d-aeae-4a61-b88e-e4b9320a1451",
+        "sourceId": "ffcb3fcd-c9f6-45bd-b25f-fc966594d1fe",
+        "name": "Session continuity",
+        "segmentId": "segment-3e482f6a-2133-4f2f-8619-3277d8e2f88e",
+        "takeId": "take-3d8a58a5-5189-4b2f-8e99-b7d0478ea250",
+        "sourceStart": 0,
+        "sourceEnd": 8.0,
+        "edits": {
+          "trimStart": 0,
+          "trimEnd": null,
+          "cuts": [],
+          "speed": []
+        },
+        "screen": {
+          "cornerRadius": 0,
+          "shadow": 0,
+          "crop": null
+        },
+        "camera": {
+          "shape": "circle",
+          "cornerRadius": 0.12,
+          "mirror": true,
+          "borderWidth": 0,
+          "borderColor": "#FFFFFF",
+          "shadow": 0.35,
+          "crop": null,
+          "cutout": "none"
+        },
+        "scenes": [
+          {
+            "start": 0,
+            "layout": "screen",
+            "bubble": {
+              "anchor": "bottomRight",
+              "size": 0.24,
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "split": {
+              "cameraSide": "trailing",
+              "cameraFraction": 0.3
+            },
+            "transition": {
+              "kind": "cut",
+              "duration": 0.35
+            }
+          }
+        ],
+        "zooms": [],
+        "audio": {
+          "muted": false,
+          "volume": 1,
+          "systemVolume": 1,
+          "microphoneVolume": 1
+        },
+        "overlays": {
+          "clicks": {
+            "enabled": true,
+            "color": "#0A84FF",
+            "size": 40,
+            "strokeWidth": 3,
+            "opacity": 0.85,
+            "duration": 0.45
+          },
+          "branding": false,
+          "annotations": [],
+          "captions": {
+            "enabled": false,
+            "size": "medium",
+            "position": "bottom",
+            "appearance": "classicOutline"
+          }
+        },
+        "captions": {
+          "cues": []
+        }
+      },
+      {
+        "id": "c1dc64b1-3772-4dc2-961d-3f8c8f234282",
+        "sourceId": "67eaf178-a37d-40c5-a5ef-307a8557fc71",
+        "name": "Eclipse",
+        "segmentId": "segment-3bbdbbba-8392-490c-91fc-17f58e7f3f6e",
+        "takeId": "take-839ce5a3-7c92-4c02-aab9-945d9495ed36",
+        "sourceStart": 0,
+        "sourceEnd": 4.266666666666667,
+        "edits": {
+          "trimStart": 0,
+          "trimEnd": null,
+          "cuts": [],
+          "speed": []
+        },
+        "screen": {
+          "cornerRadius": 0,
+          "shadow": 0,
+          "crop": null
+        },
+        "camera": {
+          "shape": "circle",
+          "cornerRadius": 0.12,
+          "mirror": true,
+          "borderWidth": 0,
+          "borderColor": "#FFFFFF",
+          "shadow": 0.35,
+          "crop": null,
+          "cutout": "none"
+        },
+        "scenes": [
+          {
+            "start": 0,
+            "layout": "screen",
+            "bubble": {
+              "anchor": "bottomRight",
+              "size": 0.24,
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "split": {
+              "cameraSide": "trailing",
+              "cameraFraction": 0.3
+            },
+            "transition": {
+              "kind": "cut",
+              "duration": 0.35
+            }
+          }
+        ],
+        "zooms": [],
+        "audio": {
+          "muted": false,
+          "volume": 1,
+          "systemVolume": 1,
+          "microphoneVolume": 1
+        },
+        "overlays": {
+          "clicks": {
+            "enabled": true,
+            "color": "#0A84FF",
+            "size": 40,
+            "strokeWidth": 3,
+            "opacity": 0.85,
+            "duration": 0.45
+          },
+          "branding": false,
+          "annotations": [],
+          "captions": {
+            "enabled": false,
+            "size": "medium",
+            "position": "bottom",
+            "appearance": "classicOutline"
+          }
+        },
+        "captions": {
+          "cues": []
+        }
+      },
+      {
+        "id": "08391330-2f1f-4df5-bb93-0f1883e85547",
+        "sourceId": "425f28cd-69a6-4f6f-84a3-b96c47de52d4",
+        "name": "Xcode",
+        "segmentId": "segment-b645a64f-e08e-459f-9a6b-c8ff1b6b9fa1",
+        "takeId": "take-868f627b-f6f2-421c-adfd-2cbc3615c603",
+        "sourceStart": 0,
+        "sourceEnd": 8.366666666666667,
+        "edits": {
+          "trimStart": 0,
+          "trimEnd": null,
+          "cuts": [],
+          "speed": []
+        },
+        "screen": {
+          "cornerRadius": 0,
+          "shadow": 0,
+          "crop": null
+        },
+        "camera": {
+          "shape": "circle",
+          "cornerRadius": 0.12,
+          "mirror": true,
+          "borderWidth": 0,
+          "borderColor": "#FFFFFF",
+          "shadow": 0.35,
+          "crop": null,
+          "cutout": "none"
+        },
+        "scenes": [
+          {
+            "start": 0,
+            "layout": "screen",
+            "bubble": {
+              "anchor": "bottomRight",
+              "size": 0.24,
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "split": {
+              "cameraSide": "trailing",
+              "cameraFraction": 0.3
+            },
+            "transition": {
+              "kind": "cut",
+              "duration": 0.35
+            }
+          }
+        ],
+        "zooms": [],
+        "audio": {
+          "muted": false,
+          "volume": 1,
+          "systemVolume": 1,
+          "microphoneVolume": 1
+        },
+        "overlays": {
+          "clicks": {
+            "enabled": true,
+            "color": "#0A84FF",
+            "size": 40,
+            "strokeWidth": 3,
+            "opacity": 0.85,
+            "duration": 0.45
+          },
+          "branding": false,
+          "annotations": [],
+          "captions": {
+            "enabled": false,
+            "size": "medium",
+            "position": "bottom",
+            "appearance": "classicOutline"
+          }
+        },
+        "captions": {
+          "cues": []
+        }
+      },
+      {
+        "id": "55c58ef5-2672-4a9b-8a28-a23277ea2e21",
+        "sourceId": "8c6329bd-d4c4-4e8e-b531-cfa1374bc7f8",
+        "name": "Browser use",
+        "segmentId": "segment-c2330bba-4b79-452f-8e9c-7ebc260ee007",
+        "takeId": "take-7a0895d5-c108-4fe5-89e1-f9d15d562c2f",
+        "sourceStart": 0,
+        "sourceEnd": 8.366666666666667,
+        "edits": {
+          "trimStart": 0,
+          "trimEnd": null,
+          "cuts": [],
+          "speed": []
+        },
+        "screen": {
+          "cornerRadius": 0,
+          "shadow": 0,
+          "crop": null
+        },
+        "camera": {
+          "shape": "circle",
+          "cornerRadius": 0.12,
+          "mirror": true,
+          "borderWidth": 0,
+          "borderColor": "#FFFFFF",
+          "shadow": 0.35,
+          "crop": null,
+          "cutout": "none"
+        },
+        "scenes": [
+          {
+            "start": 0,
+            "layout": "screen",
+            "bubble": {
+              "anchor": "bottomRight",
+              "size": 0.24,
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "split": {
+              "cameraSide": "trailing",
+              "cameraFraction": 0.3
+            },
+            "transition": {
+              "kind": "cut",
+              "duration": 0.35
+            }
+          }
+        ],
+        "zooms": [],
+        "audio": {
+          "muted": false,
+          "volume": 1,
+          "systemVolume": 1,
+          "microphoneVolume": 1
+        },
+        "overlays": {
+          "clicks": {
+            "enabled": true,
+            "color": "#0A84FF",
+            "size": 40,
+            "strokeWidth": 3,
+            "opacity": 0.85,
+            "duration": 0.45
+          },
+          "branding": false,
+          "annotations": [],
+          "captions": {
+            "enabled": false,
+            "size": "medium",
+            "position": "bottom",
+            "appearance": "classicOutline"
+          }
+        },
+        "captions": {
+          "cues": []
+        }
+      },
+      {
+        "id": "53f7f8a2-c632-4904-99df-45f1e492e558",
+        "sourceId": "a9de39cd-490f-4ed6-9813-0bec401a6a90",
+        "name": "Closing",
+        "segmentId": "segment-a9cc3b0f-00f9-4bc4-a27b-83e328fa2c6e",
+        "takeId": "take-840e22ab-50b8-465d-b624-d1863d528a2a",
+        "sourceStart": 0,
+        "sourceEnd": 6.0,
+        "edits": {
+          "trimStart": 0,
+          "trimEnd": null,
+          "cuts": [],
+          "speed": []
+        },
+        "screen": {
+          "cornerRadius": 0,
+          "shadow": 0,
+          "crop": null
+        },
+        "camera": {
+          "shape": "circle",
+          "cornerRadius": 0.12,
+          "mirror": true,
+          "borderWidth": 0,
+          "borderColor": "#FFFFFF",
+          "shadow": 0.35,
+          "crop": null,
+          "cutout": "none"
+        },
+        "scenes": [
+          {
+            "start": 0,
+            "layout": "screen",
+            "bubble": {
+              "anchor": "bottomRight",
+              "size": 0.24,
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "split": {
+              "cameraSide": "trailing",
+              "cameraFraction": 0.3
+            },
+            "transition": {
+              "kind": "cut",
+              "duration": 0.35
+            }
+          }
+        ],
+        "zooms": [],
+        "audio": {
+          "muted": false,
+          "volume": 1,
+          "systemVolume": 1,
+          "microphoneVolume": 1
+        },
+        "overlays": {
+          "clicks": {
+            "enabled": true,
+            "color": "#0A84FF",
+            "size": 40,
+            "strokeWidth": 3,
+            "opacity": 0.85,
+            "duration": 0.45
+          },
+          "branding": false,
+          "annotations": [],
+          "captions": {
+            "enabled": false,
+            "size": "medium",
+            "position": "bottom",
+            "appearance": "classicOutline"
+          }
+        },
+        "captions": {
+          "cues": []
+        }
+      }
+    ]
+  },
+  "plan": {
+    "segments": [
+      {
+        "id": "segment-4f1b3b5c-fd46-428a-8645-d2098b54969e",
+        "title": "Opening",
+        "notes": "See ../README.md for current timing and editorial notes.",
+        "script": "",
+        "status": "recorded",
+        "layout": "screen",
+        "takes": [
+          {
+            "id": "take-9ac36945-06d6-41db-8c01-628e4d80173f",
+            "name": "Take 1",
+            "createdAt": "2026-12-10T09:48:53Z",
+            "origin": "imported",
+            "sourceIds": [
+              "e78317d1-6353-45a9-a524-f0d6e6483745"
+            ]
+          }
+        ],
+        "activeTakeId": "take-9ac36945-06d6-41db-8c01-628e4d80173f"
+      },
+      {
+        "id": "segment-c7813f38-1ad9-47d6-9bd3-70e4e4fcec9d",
+        "title": "Copilot Fusion",
+        "notes": "See ../README.md for current timing and editorial notes.",
+        "script": "",
+        "status": "recorded",
+        "layout": "screen",
+        "takes": [
+          {
+            "id": "take-399c63f5-b6ef-490a-88ea-f2688f498f4c",
+            "name": "Take 1",
+            "createdAt": "2026-12-10T09:48:53Z",
+            "origin": "imported",
+            "sourceIds": [
+              "80077587-56b3-46d2-aa7c-d37c1fb1f9cd"
+            ]
+          }
+        ],
+        "activeTakeId": "take-399c63f5-b6ef-490a-88ea-f2688f498f4c"
+      },
+      {
+        "id": "segment-87bd1849-3d3a-4450-a944-cda64c109035",
+        "title": "Agent customization",
+        "notes": "See ../README.md for current timing and editorial notes.",
+        "script": "",
+        "status": "recorded",
+        "layout": "screen",
+        "takes": [
+          {
+            "id": "take-49519076-5647-4bf8-a174-de17a9c56c58",
+            "name": "Take 1",
+            "createdAt": "2026-12-10T09:48:54Z",
+            "origin": "imported",
+            "sourceIds": [
+              "7e0bf577-8b36-4bcc-9192-744e66d700f6"
+            ]
+          }
+        ],
+        "activeTakeId": "take-49519076-5647-4bf8-a174-de17a9c56c58"
+      },
+      {
+        "id": "segment-3e482f6a-2133-4f2f-8619-3277d8e2f88e",
+        "title": "Session continuity",
+        "notes": "See ../README.md for current timing and editorial notes.",
+        "script": "",
+        "status": "recorded",
+        "layout": "screen",
+        "takes": [
+          {
+            "id": "take-3d8a58a5-5189-4b2f-8e99-b7d0478ea250",
+            "name": "Take 1",
+            "createdAt": "2026-12-10T09:48:54Z",
+            "origin": "imported",
+            "sourceIds": [
+              "ffcb3fcd-c9f6-45bd-b25f-fc966594d1fe"
+            ]
+          }
+        ],
+        "activeTakeId": "take-3d8a58a5-5189-4b2f-8e99-b7d0478ea250"
+      },
+      {
+        "id": "segment-3bbdbbba-8392-490c-91fc-17f58e7f3f6e",
+        "title": "Eclipse",
+        "notes": "See ../README.md for current timing and editorial notes.",
+        "script": "",
+        "status": "recorded",
+        "layout": "screen",
+        "takes": [
+          {
+            "id": "take-839ce5a3-7c92-4c02-aab9-945d9495ed36",
+            "name": "Take 1",
+            "createdAt": "2026-12-10T09:48:54Z",
+            "origin": "imported",
+            "sourceIds": [
+              "67eaf178-a37d-40c5-a5ef-307a8557fc71"
+            ]
+          }
+        ],
+        "activeTakeId": "take-839ce5a3-7c92-4c02-aab9-945d9495ed36"
+      },
+      {
+        "id": "segment-b645a64f-e08e-459f-9a6b-c8ff1b6b9fa1",
+        "title": "Xcode",
+        "notes": "See ../README.md for current timing and editorial notes.",
+        "script": "",
+        "status": "recorded",
+        "layout": "screen",
+        "takes": [
+          {
+            "id": "take-868f627b-f6f2-421c-adfd-2cbc3615c603",
+            "name": "Take 1",
+            "createdAt": "2026-12-10T09:48:55Z",
+            "origin": "imported",
+            "sourceIds": [
+              "425f28cd-69a6-4f6f-84a3-b96c47de52d4"
+            ]
+          }
+        ],
+        "activeTakeId": "take-868f627b-f6f2-421c-adfd-2cbc3615c603"
+      },
+      {
+        "id": "segment-c2330bba-4b79-452f-8e9c-7ebc260ee007",
+        "title": "Browser use",
+        "notes": "See ../README.md for current timing and editorial notes.",
+        "script": "",
+        "status": "recorded",
+        "layout": "screen",
+        "takes": [
+          {
+            "id": "take-7a0895d5-c108-4fe5-89e1-f9d15d562c2f",
+            "name": "Take 1",
+            "createdAt": "2026-12-10T09:48:55Z",
+            "origin": "imported",
+            "sourceIds": [
+              "8c6329bd-d4c4-4e8e-b531-cfa1374bc7f8"
+            ]
+          }
+        ],
+        "activeTakeId": "take-7a0895d5-c108-4fe5-89e1-f9d15d562c2f"
+      },
+      {
+        "id": "segment-a9cc3b0f-00f9-4bc4-a27b-83e328fa2c6e",
+        "title": "Closing",
+        "notes": "See ../README.md for current timing and editorial notes.",
+        "script": "",
+        "status": "recorded",
+        "layout": "screen",
+        "takes": [
+          {
+            "id": "take-840e22ab-50b8-465d-b624-d1863d528a2a",
+            "name": "Take 1",
+            "createdAt": "2026-12-10T09:48:55Z",
+            "origin": "imported",
+            "sourceIds": [
+              "a9de39cd-490f-4ed6-9813-0bec401a6a90"
+            ]
+          }
+        ],
+        "activeTakeId": "take-840e22ab-50b8-465d-b624-d1863d528a2a"
+      }
+    ]
+  },
+  "canvas": {
+    "size": {
+      "width": 1920,
+      "height": 1080
+    },
+    "aspect": "auto",
+    "padding": 0,
+    "background": {
+      "style": "gradient",
+      "preset": "ocean",
+      "primary": "#2687E8",
+      "secondary": "#2EE0BF",
+      "gradientDirectionDegrees": 45,
+      "image": null
+    }
+  },
+  "screen": {
+    "cornerRadius": 0,
+    "shadow": 0,
+    "crop": null
+  },
+  "camera": {
+    "shape": "circle",
+    "cornerRadius": 0.12,
+    "mirror": true,
+    "borderWidth": 0,
+    "borderColor": "#FFFFFF",
+    "shadow": 0.35,
+    "crop": null,
+    "cutout": "none"
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "layout": "screen",
+      "bubble": {
+        "anchor": "bottomRight",
+        "size": 0.24,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "split": {
+        "cameraSide": "trailing",
+        "cameraFraction": 0.3
+      },
+      "transition": {
+        "kind": "cut",
+        "duration": 0.35
+      }
+    }
+  ],
+  "zooms": [],
+  "edits": {
+    "trimStart": 0,
+    "trimEnd": null,
+    "cuts": [],
+    "speed": []
+  },
+  "audio": {
+    "muted": false,
+    "volume": 1,
+    "systemVolume": 1,
+    "microphoneVolume": 1
+  },
+  "overlays": {
+    "clicks": {
+      "enabled": true,
+      "color": "#0A84FF",
+      "size": 40,
+      "strokeWidth": 3,
+      "opacity": 0.85,
+      "duration": 0.45
+    },
+    "branding": false,
+    "annotations": [],
+    "captions": {
+      "enabled": false,
+      "size": "medium",
+      "position": "bottom",
+      "appearance": "classicOutline"
+    }
+  },
+  "captions": {
+    "cues": []
+  },
+  "exports": []
+}
