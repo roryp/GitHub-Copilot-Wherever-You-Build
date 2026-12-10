@@ -1,0 +1,2 @@
+# Preserve release bytes for MANIFEST.sha256 on every platform.
+* -text
