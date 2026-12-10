@@ -1,0 +1,9 @@
+Segment,In frame,Out frame (exclusive),FPS
+Opening,0,180,30
+Fusion,180,510,30
+Customizations,510,750,30
+Session-Continuity,750,990,30
+Eclipse,990,1118,30
+Xcode,1118,1369,30
+Browser-Use,1369,1620,30
+Closing,1620,1800,30
