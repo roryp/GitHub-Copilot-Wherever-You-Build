@@ -1,5 +1,6 @@
 # GitHub Copilot: Wherever You Build
 
-[Open the corrected 60-second cut and editor handoff](Latest/README.md).
+- **[Watch the 60-second review](Latest/Narrated.mp4)**
+- **[Download the editable Tiny Clips project](Latest/Tiny-Clips-Handoff.zip)**
 
-The [original handoff](START-HERE.md) remains here for reference.
+[Editing and voiceover notes](Latest/README.md) · [Earlier handoff](START-HERE.md)

@@ -1,13 +1,16 @@
-# GitHub Copilot: Wherever You Build
+# 60-second promo: review and edit
 
-60-second third-party editor promo, 1920 x 1080 at 30 fps.
+- **[Watch the narrated review](Narrated.mp4)**
+- **[Download the Tiny Clips handoff](Tiny-Clips-Handoff.zip)**
 
-- [Narrated review](Narrated.mp4)
-- [Picture-only master](Picture-Only.mp4)
-- [Tiny Clips project](Tiny-Clips-Project/Wherever-You-Build.tinyclips)
-- [Temporary guide narration WAV](Guide-Voiceover.wav)
-- [Frame-accurate timeline](Timeline.csv)
+## Open and edit
 
-Open the Tiny Clips project with its seven sibling MP4s in the same folder. Picture transitions are baked into the clips. The guide WAV is separate; line it up at frame zero for editing or use the narrated MP4 for playback.
+1. Unzip the whole package and open `Tiny-Clips-Project/Wherever-You-Build.tinyclips` in Tiny Clips Studio. Keep all seven MP4s next to the project file.
+2. Press Play. The temporary guide audio is already in the scene clips. It plays and exports with them, and moves or trims with each clip. It is not a separate timeline track.
+3. For the final voiceover, use the [picture-only master](Picture-Only.mp4) and place the new recording at 0:00 in your editor. If you make new picture edits in Studio, mute the guide audio on the clips before exporting and adding your own read.
 
-This cut includes Copilot Fusion, automations and agent customization, session continuity into the Copilot app, Eclipse, and Xcode. It shows GitHub Copilot selected from the Xcode dropdown and starting a SwiftUI chart task. Browser Use is not part of this cut. Previous versions are retained in Git history.
+The existing labels, zooms, and fades are part of the clips. The cut is 1920 × 1080 at 30 fps.
+
+## How the narration script was made
+
+The script was drafted from the revised storyboard, then shortened and timed against the demos so the words land on the actions they describe. The review uses a temporary synthesized read of those timed cues. Use the [guide WAV](Guide-Voiceover.wav) and [scene timings](Timeline.csv) as references when recording the final read.
