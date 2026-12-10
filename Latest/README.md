@@ -1,16 +1,9 @@
-# 60-second promo: review and edit
+# GitHub Copilot: Wherever You Build
 
-- **[Watch the narrated review](Narrated.mp4)**
-- **[Download the Tiny Clips handoff](Tiny-Clips-Handoff.zip)**
+- **[Watch the 60-second cut](Narrated.mp4)**
+- **[Download the editable Tiny Clips project](Tiny-Clips-Handoff.zip)**
+- **[Download the picture-only master](Picture-Only.mp4)**
 
-## Open and edit
+Unzip the whole handoff and open `Tiny-Clips-Project/Wherever-You-Build.tinyclips` in Tiny Clips Studio. Keep the seven scene MP4s next to the project file. The clips contain the aligned final narration, so it plays and trims with the project. It is not a separate audio track.
 
-1. Unzip the whole package and open `Tiny-Clips-Project/Wherever-You-Build.tinyclips` in Tiny Clips Studio. Keep all seven MP4s next to the project file.
-2. Press Play. The temporary guide audio is already in the scene clips. It plays and exports with them, and moves or trims with each clip. It is not a separate timeline track.
-3. For the final voiceover, use the [picture-only master](Picture-Only.mp4) and place the new recording at 0:00 in your editor. If you make new picture edits in Studio, mute the guide audio on the clips before exporting and adding your own read.
-
-The existing labels, zooms, and fades are part of the clips. The cut is 1920 × 1080 at 30 fps.
-
-## How the narration script was made
-
-The script was drafted from the revised storyboard, then shortened and timed against the demos so the words land on the actions they describe. The review uses a temporary synthesized read of those timed cues. Use the [guide WAV](Guide-Voiceover.wav) and [scene timings](Timeline.csv) as references when recording the final read.
+The cut is 1920 x 1080 at 30 fps. The opening and closing artwork, zooms and fades are part of the clips. Use the [timeline](Timeline.csv) to find each scene. The [speaking cues](Speaking-Cues.md) were drafted from the revised storyboard and timed against the demos. Use the picture-only master for another voiceover.

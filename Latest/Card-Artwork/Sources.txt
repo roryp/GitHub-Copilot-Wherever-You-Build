@@ -1,0 +1,9 @@
+GitHub Copilot product page: https://github.com/features/copilot
+JetBrains IDEs: https://images.ctfassets.net/8aevphvgewt8/CfJG5jqR3AuBT0cwGFMTL/aec0b3165ec3f6a1c79647f14dc5c43f/jetbrains-logo.svg
+Eclipse: https://images.ctfassets.net/8aevphvgewt8/1nvafxTTqOF8w2XDR7CkuA/44bb7e720b4419efb268e083005a807b/eclipse.svg
+Xcode: https://images.ctfassets.net/8aevphvgewt8/5rpfOFEbmDPx64DPRUg9lu/12a253bb191080bd5d5a6578fd672a43/xcode.svg
+VS Code: https://images.ctfassets.net/8aevphvgewt8/1ONdpULImDTg1hvViJc4y4/7333c344adb27291b62c1994e41e6207/vscode.svg
+Visual Studio: https://images.ctfassets.net/8aevphvgewt8/1imp1uopLSh8PMpI3v79cD/35ffd7d98bd5dafc27b0f18dd4361d25/visualstudio.webp
+Neovim: https://images.ctfassets.net/8aevphvgewt8/nBFzBcj8d52JPUU9ktsbE/e89ed7d8f4006da473988bcbce863a86/neovim.svg
+Raycast: https://images.ctfassets.net/8aevphvgewt8/1RufMGaeOaZ0tVf4z5Gil3/36064a43cc14d6c9c1a8824bd58a057d/raycast-logo.svg
+GitHub Copilot mark: https://github.com/primer/octicons/blob/main/icons/copilot-24.svg

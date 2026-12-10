@@ -2,7 +2,7 @@ Scene,In frame,Out frame (exclusive),FPS,Media
 Opening,0,180,30,Tiny-Clips-Project/01-Opening.mp4
 Fusion,180,510,30,Tiny-Clips-Project/02-Fusion.mp4
 Customizations,510,750,30,Tiny-Clips-Project/03-Customizations.mp4
-Session Continuity,750,1042,30,Tiny-Clips-Project/04-Session-Continuity.mp4
-Eclipse,1042,1252,30,Tiny-Clips-Project/05-Eclipse.mp4
+Session Continuity,750,981,30,Tiny-Clips-Project/04-Session-Continuity.mp4
+Eclipse,981,1252,30,Tiny-Clips-Project/05-Eclipse.mp4
 Xcode,1252,1620,30,Tiny-Clips-Project/06-Xcode.mp4
 Closing,1620,1800,30,Tiny-Clips-Project/07-Closing.mp4

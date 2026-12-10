@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "id": "7f128093-c40f-463a-8ea3-ed43fb4d2171",
-  "name": "Wherever You Build - Studio guide audio",
+  "id": "6baf7b88-468b-458e-948f-1def0ea73ae4",
+  "name": "Wherever You Build - Expanded IDE lineup",
   "createdAt": "2026-12-10T14:13:24Z",
   "modifiedAt": "2026-12-10T16:46:24Z",
   "lastOpenedAt": "2026-12-10T14:13:24Z",
@@ -84,7 +84,7 @@
           "width": 1920,
           "height": 1080,
           "frameRate": 30,
-          "duration": 9.733333333333333,
+          "duration": 7.7,
           "external": false,
           "rotationDegrees": 0
         },
@@ -101,7 +101,7 @@
           "width": 1920,
           "height": 1080,
           "frameRate": 30,
-          "duration": 7.0,
+          "duration": 9.033333333333333,
           "external": false,
           "rotationDegrees": 0
         },
@@ -387,7 +387,7 @@
         "segmentId": null,
         "takeId": null,
         "sourceStart": 0,
-        "sourceEnd": 9.733333333333333,
+        "sourceEnd": 7.7,
         "edits": {
           "trimStart": 0,
           "trimEnd": null,
@@ -465,7 +465,7 @@
         "segmentId": null,
         "takeId": null,
         "sourceStart": 0,
-        "sourceEnd": 7.0,
+        "sourceEnd": 9.033333333333333,
         "edits": {
           "trimStart": 0,
           "trimEnd": null,
