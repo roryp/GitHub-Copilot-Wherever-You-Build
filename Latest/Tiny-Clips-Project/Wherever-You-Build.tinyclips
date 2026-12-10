@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "id": "c071e626-abff-4c8a-89e9-1917d232a60f",
-  "name": "GitHub Copilot - Wherever You Build (corrected cut)",
-  "createdAt": "2026-12-10T12:40:24Z",
-  "modifiedAt": "2026-12-10T12:40:24Z",
-  "lastOpenedAt": "2026-12-10T12:40:24Z",
+  "id": "9c5118cd-9948-4a67-9b77-bb874762e9dc",
+  "name": "Wherever You Build - James Xcode v3",
+  "createdAt": "2026-12-10T14:13:24Z",
+  "modifiedAt": "2026-12-10T16:46:24Z",
+  "lastOpenedAt": "2026-12-10T14:13:24Z",
   "app": {
     "platform": "windows",
     "version": "2.4.1.0"
@@ -25,7 +25,7 @@
   },
   "mediaSources": [
     {
-      "id": "e78317d1-6353-45a9-a524-f0d6e6483745",
+      "id": "2607783d-2a2f-45d3-8f72-e15b4d6ae382",
       "kind": "flatVideo",
       "sources": {
         "screen": {
@@ -42,7 +42,7 @@
       }
     },
     {
-      "id": "80077587-56b3-46d2-aa7c-d37c1fb1f9cd",
+      "id": "9a02f41e-e19a-4cdc-82d7-33031c2eeb27",
       "kind": "flatVideo",
       "sources": {
         "screen": {
@@ -59,7 +59,7 @@
       }
     },
     {
-      "id": "7e0bf577-8b36-4bcc-9192-744e66d700f6",
+      "id": "1989e609-a021-4b87-9275-0ceb69937ffb",
       "kind": "flatVideo",
       "sources": {
         "screen": {
@@ -76,7 +76,7 @@
       }
     },
     {
-      "id": "ffcb3fcd-c9f6-45bd-b25f-fc966594d1fe",
+      "id": "3a2b3b37-9deb-4994-aba8-dbe042456dd3",
       "kind": "flatVideo",
       "sources": {
         "screen": {
@@ -84,7 +84,7 @@
           "width": 1920,
           "height": 1080,
           "frameRate": 30,
-          "duration": 8.0,
+          "duration": 9.733333333333333,
           "external": false,
           "rotationDegrees": 0
         },
@@ -93,7 +93,7 @@
       }
     },
     {
-      "id": "67eaf178-a37d-40c5-a5ef-307a8557fc71",
+      "id": "ea4c1de6-2d59-4b56-98cb-f4a8003fab46",
       "kind": "flatVideo",
       "sources": {
         "screen": {
@@ -101,7 +101,7 @@
           "width": 1920,
           "height": 1080,
           "frameRate": 30,
-          "duration": 4.266666666666667,
+          "duration": 7.0,
           "external": false,
           "rotationDegrees": 0
         },
@@ -110,7 +110,7 @@
       }
     },
     {
-      "id": "425f28cd-69a6-4f6f-84a3-b96c47de52d4",
+      "id": "f2e1c1d7-a1f5-4fac-ac47-5198554859ca",
       "kind": "flatVideo",
       "sources": {
         "screen": {
@@ -118,7 +118,7 @@
           "width": 1920,
           "height": 1080,
           "frameRate": 30,
-          "duration": 8.366666666666667,
+          "duration": 12.266666666666667,
           "external": false,
           "rotationDegrees": 0
         },
@@ -127,28 +127,11 @@
       }
     },
     {
-      "id": "8c6329bd-d4c4-4e8e-b531-cfa1374bc7f8",
+      "id": "05d899d7-594c-43fd-af98-a93b5ab79d4a",
       "kind": "flatVideo",
       "sources": {
         "screen": {
-          "file": "07-Browser-Use.mp4",
-          "width": 1920,
-          "height": 1080,
-          "frameRate": 30,
-          "duration": 8.366666666666667,
-          "external": false,
-          "rotationDegrees": 0
-        },
-        "camera": null,
-        "events": null
-      }
-    },
-    {
-      "id": "a9de39cd-490f-4ed6-9813-0bec401a6a90",
-      "kind": "flatVideo",
-      "sources": {
-        "screen": {
-          "file": "08-Closing.mp4",
+          "file": "07-Closing.mp4",
           "width": 1920,
           "height": 1080,
           "frameRate": 30,
@@ -164,11 +147,11 @@
   "timeline": {
     "clips": [
       {
-        "id": "c50428eb-d304-44ff-b870-d950f985bb13",
-        "sourceId": "e78317d1-6353-45a9-a524-f0d6e6483745",
+        "id": "99daf75a-e1a7-43dd-95b7-afa0e963fe75",
+        "sourceId": "2607783d-2a2f-45d3-8f72-e15b4d6ae382",
         "name": "Opening",
-        "segmentId": "segment-4f1b3b5c-fd46-428a-8645-d2098b54969e",
-        "takeId": "take-9ac36945-06d6-41db-8c01-628e4d80173f",
+        "segmentId": null,
+        "takeId": null,
         "sourceStart": 0,
         "sourceEnd": 6.0,
         "edits": {
@@ -221,7 +204,7 @@
         },
         "overlays": {
           "clicks": {
-            "enabled": true,
+            "enabled": false,
             "color": "#0A84FF",
             "size": 40,
             "strokeWidth": 3,
@@ -242,11 +225,11 @@
         }
       },
       {
-        "id": "f8f4de82-7b77-4fd6-8bff-48c30e10bf06",
-        "sourceId": "80077587-56b3-46d2-aa7c-d37c1fb1f9cd",
-        "name": "Copilot Fusion",
-        "segmentId": "segment-c7813f38-1ad9-47d6-9bd3-70e4e4fcec9d",
-        "takeId": "take-399c63f5-b6ef-490a-88ea-f2688f498f4c",
+        "id": "ceaa06c1-d0f3-41e3-bc72-c4c9d0fb694f",
+        "sourceId": "9a02f41e-e19a-4cdc-82d7-33031c2eeb27",
+        "name": "Fusion",
+        "segmentId": null,
+        "takeId": null,
         "sourceStart": 0,
         "sourceEnd": 11.0,
         "edits": {
@@ -299,7 +282,7 @@
         },
         "overlays": {
           "clicks": {
-            "enabled": true,
+            "enabled": false,
             "color": "#0A84FF",
             "size": 40,
             "strokeWidth": 3,
@@ -320,11 +303,11 @@
         }
       },
       {
-        "id": "98eddf9f-9f58-465a-94cc-8625f8c122a5",
-        "sourceId": "7e0bf577-8b36-4bcc-9192-744e66d700f6",
-        "name": "Agent customization",
-        "segmentId": "segment-87bd1849-3d3a-4450-a944-cda64c109035",
-        "takeId": "take-49519076-5647-4bf8-a174-de17a9c56c58",
+        "id": "a423a13b-8701-46a6-836f-130246f49626",
+        "sourceId": "1989e609-a021-4b87-9275-0ceb69937ffb",
+        "name": "Customizations",
+        "segmentId": null,
+        "takeId": null,
         "sourceStart": 0,
         "sourceEnd": 8.0,
         "edits": {
@@ -377,7 +360,7 @@
         },
         "overlays": {
           "clicks": {
-            "enabled": true,
+            "enabled": false,
             "color": "#0A84FF",
             "size": 40,
             "strokeWidth": 3,
@@ -398,13 +381,13 @@
         }
       },
       {
-        "id": "0a53e22d-aeae-4a61-b88e-e4b9320a1451",
-        "sourceId": "ffcb3fcd-c9f6-45bd-b25f-fc966594d1fe",
-        "name": "Session continuity",
-        "segmentId": "segment-3e482f6a-2133-4f2f-8619-3277d8e2f88e",
-        "takeId": "take-3d8a58a5-5189-4b2f-8e99-b7d0478ea250",
+        "id": "059f7c15-740b-48c5-8765-a5b35be4d761",
+        "sourceId": "3a2b3b37-9deb-4994-aba8-dbe042456dd3",
+        "name": "Session Continuity",
+        "segmentId": null,
+        "takeId": null,
         "sourceStart": 0,
-        "sourceEnd": 8.0,
+        "sourceEnd": 9.733333333333333,
         "edits": {
           "trimStart": 0,
           "trimEnd": null,
@@ -455,7 +438,7 @@
         },
         "overlays": {
           "clicks": {
-            "enabled": true,
+            "enabled": false,
             "color": "#0A84FF",
             "size": 40,
             "strokeWidth": 3,
@@ -476,13 +459,13 @@
         }
       },
       {
-        "id": "c1dc64b1-3772-4dc2-961d-3f8c8f234282",
-        "sourceId": "67eaf178-a37d-40c5-a5ef-307a8557fc71",
+        "id": "c36d405e-8ca2-4904-9325-2b5c4346707b",
+        "sourceId": "ea4c1de6-2d59-4b56-98cb-f4a8003fab46",
         "name": "Eclipse",
-        "segmentId": "segment-3bbdbbba-8392-490c-91fc-17f58e7f3f6e",
-        "takeId": "take-839ce5a3-7c92-4c02-aab9-945d9495ed36",
+        "segmentId": null,
+        "takeId": null,
         "sourceStart": 0,
-        "sourceEnd": 4.266666666666667,
+        "sourceEnd": 7.0,
         "edits": {
           "trimStart": 0,
           "trimEnd": null,
@@ -533,7 +516,7 @@
         },
         "overlays": {
           "clicks": {
-            "enabled": true,
+            "enabled": false,
             "color": "#0A84FF",
             "size": 40,
             "strokeWidth": 3,
@@ -554,13 +537,13 @@
         }
       },
       {
-        "id": "08391330-2f1f-4df5-bb93-0f1883e85547",
-        "sourceId": "425f28cd-69a6-4f6f-84a3-b96c47de52d4",
+        "id": "a98dcdc7-e16b-4f69-a359-c0197ba200d7",
+        "sourceId": "f2e1c1d7-a1f5-4fac-ac47-5198554859ca",
         "name": "Xcode",
-        "segmentId": "segment-b645a64f-e08e-459f-9a6b-c8ff1b6b9fa1",
-        "takeId": "take-868f627b-f6f2-421c-adfd-2cbc3615c603",
+        "segmentId": null,
+        "takeId": null,
         "sourceStart": 0,
-        "sourceEnd": 8.366666666666667,
+        "sourceEnd": 12.266666666666667,
         "edits": {
           "trimStart": 0,
           "trimEnd": null,
@@ -611,7 +594,7 @@
         },
         "overlays": {
           "clicks": {
-            "enabled": true,
+            "enabled": false,
             "color": "#0A84FF",
             "size": 40,
             "strokeWidth": 3,
@@ -632,89 +615,11 @@
         }
       },
       {
-        "id": "55c58ef5-2672-4a9b-8a28-a23277ea2e21",
-        "sourceId": "8c6329bd-d4c4-4e8e-b531-cfa1374bc7f8",
-        "name": "Browser use",
-        "segmentId": "segment-c2330bba-4b79-452f-8e9c-7ebc260ee007",
-        "takeId": "take-7a0895d5-c108-4fe5-89e1-f9d15d562c2f",
-        "sourceStart": 0,
-        "sourceEnd": 8.366666666666667,
-        "edits": {
-          "trimStart": 0,
-          "trimEnd": null,
-          "cuts": [],
-          "speed": []
-        },
-        "screen": {
-          "cornerRadius": 0,
-          "shadow": 0,
-          "crop": null
-        },
-        "camera": {
-          "shape": "circle",
-          "cornerRadius": 0.12,
-          "mirror": true,
-          "borderWidth": 0,
-          "borderColor": "#FFFFFF",
-          "shadow": 0.35,
-          "crop": null,
-          "cutout": "none"
-        },
-        "scenes": [
-          {
-            "start": 0,
-            "layout": "screen",
-            "bubble": {
-              "anchor": "bottomRight",
-              "size": 0.24,
-              "offsetX": 0,
-              "offsetY": 0
-            },
-            "split": {
-              "cameraSide": "trailing",
-              "cameraFraction": 0.3
-            },
-            "transition": {
-              "kind": "cut",
-              "duration": 0.35
-            }
-          }
-        ],
-        "zooms": [],
-        "audio": {
-          "muted": false,
-          "volume": 1,
-          "systemVolume": 1,
-          "microphoneVolume": 1
-        },
-        "overlays": {
-          "clicks": {
-            "enabled": true,
-            "color": "#0A84FF",
-            "size": 40,
-            "strokeWidth": 3,
-            "opacity": 0.85,
-            "duration": 0.45
-          },
-          "branding": false,
-          "annotations": [],
-          "captions": {
-            "enabled": false,
-            "size": "medium",
-            "position": "bottom",
-            "appearance": "classicOutline"
-          }
-        },
-        "captions": {
-          "cues": []
-        }
-      },
-      {
-        "id": "53f7f8a2-c632-4904-99df-45f1e492e558",
-        "sourceId": "a9de39cd-490f-4ed6-9813-0bec401a6a90",
+        "id": "5768f3e9-7d27-4834-813c-775532890b62",
+        "sourceId": "05d899d7-594c-43fd-af98-a93b5ab79d4a",
         "name": "Closing",
-        "segmentId": "segment-a9cc3b0f-00f9-4bc4-a27b-83e328fa2c6e",
-        "takeId": "take-840e22ab-50b8-465d-b624-d1863d528a2a",
+        "segmentId": null,
+        "takeId": null,
         "sourceStart": 0,
         "sourceEnd": 6.0,
         "edits": {
@@ -767,7 +672,7 @@
         },
         "overlays": {
           "clicks": {
-            "enabled": true,
+            "enabled": false,
             "color": "#0A84FF",
             "size": 40,
             "strokeWidth": 3,
@@ -789,170 +694,7 @@
       }
     ]
   },
-  "plan": {
-    "segments": [
-      {
-        "id": "segment-4f1b3b5c-fd46-428a-8645-d2098b54969e",
-        "title": "Opening",
-        "notes": "See ../README.md for current timing and editorial notes.",
-        "script": "",
-        "status": "recorded",
-        "layout": "screen",
-        "takes": [
-          {
-            "id": "take-9ac36945-06d6-41db-8c01-628e4d80173f",
-            "name": "Take 1",
-            "createdAt": "2026-12-10T09:48:53Z",
-            "origin": "imported",
-            "sourceIds": [
-              "e78317d1-6353-45a9-a524-f0d6e6483745"
-            ]
-          }
-        ],
-        "activeTakeId": "take-9ac36945-06d6-41db-8c01-628e4d80173f"
-      },
-      {
-        "id": "segment-c7813f38-1ad9-47d6-9bd3-70e4e4fcec9d",
-        "title": "Copilot Fusion",
-        "notes": "See ../README.md for current timing and editorial notes.",
-        "script": "",
-        "status": "recorded",
-        "layout": "screen",
-        "takes": [
-          {
-            "id": "take-399c63f5-b6ef-490a-88ea-f2688f498f4c",
-            "name": "Take 1",
-            "createdAt": "2026-12-10T09:48:53Z",
-            "origin": "imported",
-            "sourceIds": [
-              "80077587-56b3-46d2-aa7c-d37c1fb1f9cd"
-            ]
-          }
-        ],
-        "activeTakeId": "take-399c63f5-b6ef-490a-88ea-f2688f498f4c"
-      },
-      {
-        "id": "segment-87bd1849-3d3a-4450-a944-cda64c109035",
-        "title": "Agent customization",
-        "notes": "See ../README.md for current timing and editorial notes.",
-        "script": "",
-        "status": "recorded",
-        "layout": "screen",
-        "takes": [
-          {
-            "id": "take-49519076-5647-4bf8-a174-de17a9c56c58",
-            "name": "Take 1",
-            "createdAt": "2026-12-10T09:48:54Z",
-            "origin": "imported",
-            "sourceIds": [
-              "7e0bf577-8b36-4bcc-9192-744e66d700f6"
-            ]
-          }
-        ],
-        "activeTakeId": "take-49519076-5647-4bf8-a174-de17a9c56c58"
-      },
-      {
-        "id": "segment-3e482f6a-2133-4f2f-8619-3277d8e2f88e",
-        "title": "Session continuity",
-        "notes": "See ../README.md for current timing and editorial notes.",
-        "script": "",
-        "status": "recorded",
-        "layout": "screen",
-        "takes": [
-          {
-            "id": "take-3d8a58a5-5189-4b2f-8e99-b7d0478ea250",
-            "name": "Take 1",
-            "createdAt": "2026-12-10T09:48:54Z",
-            "origin": "imported",
-            "sourceIds": [
-              "ffcb3fcd-c9f6-45bd-b25f-fc966594d1fe"
-            ]
-          }
-        ],
-        "activeTakeId": "take-3d8a58a5-5189-4b2f-8e99-b7d0478ea250"
-      },
-      {
-        "id": "segment-3bbdbbba-8392-490c-91fc-17f58e7f3f6e",
-        "title": "Eclipse",
-        "notes": "See ../README.md for current timing and editorial notes.",
-        "script": "",
-        "status": "recorded",
-        "layout": "screen",
-        "takes": [
-          {
-            "id": "take-839ce5a3-7c92-4c02-aab9-945d9495ed36",
-            "name": "Take 1",
-            "createdAt": "2026-12-10T09:48:54Z",
-            "origin": "imported",
-            "sourceIds": [
-              "67eaf178-a37d-40c5-a5ef-307a8557fc71"
-            ]
-          }
-        ],
-        "activeTakeId": "take-839ce5a3-7c92-4c02-aab9-945d9495ed36"
-      },
-      {
-        "id": "segment-b645a64f-e08e-459f-9a6b-c8ff1b6b9fa1",
-        "title": "Xcode",
-        "notes": "See ../README.md for current timing and editorial notes.",
-        "script": "",
-        "status": "recorded",
-        "layout": "screen",
-        "takes": [
-          {
-            "id": "take-868f627b-f6f2-421c-adfd-2cbc3615c603",
-            "name": "Take 1",
-            "createdAt": "2026-12-10T09:48:55Z",
-            "origin": "imported",
-            "sourceIds": [
-              "425f28cd-69a6-4f6f-84a3-b96c47de52d4"
-            ]
-          }
-        ],
-        "activeTakeId": "take-868f627b-f6f2-421c-adfd-2cbc3615c603"
-      },
-      {
-        "id": "segment-c2330bba-4b79-452f-8e9c-7ebc260ee007",
-        "title": "Browser use",
-        "notes": "See ../README.md for current timing and editorial notes.",
-        "script": "",
-        "status": "recorded",
-        "layout": "screen",
-        "takes": [
-          {
-            "id": "take-7a0895d5-c108-4fe5-89e1-f9d15d562c2f",
-            "name": "Take 1",
-            "createdAt": "2026-12-10T09:48:55Z",
-            "origin": "imported",
-            "sourceIds": [
-              "8c6329bd-d4c4-4e8e-b531-cfa1374bc7f8"
-            ]
-          }
-        ],
-        "activeTakeId": "take-7a0895d5-c108-4fe5-89e1-f9d15d562c2f"
-      },
-      {
-        "id": "segment-a9cc3b0f-00f9-4bc4-a27b-83e328fa2c6e",
-        "title": "Closing",
-        "notes": "See ../README.md for current timing and editorial notes.",
-        "script": "",
-        "status": "recorded",
-        "layout": "screen",
-        "takes": [
-          {
-            "id": "take-840e22ab-50b8-465d-b624-d1863d528a2a",
-            "name": "Take 1",
-            "createdAt": "2026-12-10T09:48:55Z",
-            "origin": "imported",
-            "sourceIds": [
-              "a9de39cd-490f-4ed6-9813-0bec401a6a90"
-            ]
-          }
-        ],
-        "activeTakeId": "take-840e22ab-50b8-465d-b624-d1863d528a2a"
-      }
-    ]
-  },
+  "plan": null,
   "canvas": {
     "size": {
       "width": 1920,
