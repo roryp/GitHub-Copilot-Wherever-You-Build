@@ -1,0 +1,9 @@
+﻿Scene file,Timeline in (30 fps),Timeline out (exclusive),Duration in seconds
+Scenes/01-Opening.mp4,00:00:00:00,00:00:06:00,6
+Scenes/02-Fusion.mp4,00:00:06:00,00:00:17:00,11
+Scenes/03-Customizations.mp4,00:00:17:00,00:00:25:00,8
+Scenes/04-Session-Continuity.mp4,00:00:25:00,00:00:33:00,8
+Scenes/05-Eclipse.mp4,00:00:33:00,00:00:38:00,5
+Scenes/06-Xcode.mp4,00:00:38:00,00:00:43:00,5
+Scenes/07-Browser-Use.mp4,00:00:43:00,00:00:54:00,11
+Scenes/08-Closing.mp4,00:00:54:00,00:01:00:00,6

@@ -1,0 +1,6 @@
+GitHub Octicons and Devicon artwork references; confirm final brand approvals before publication.
+IntelliJ IDEA: https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg
+Eclipse: https://raw.githubusercontent.com/devicons/devicon/master/icons/eclipse/eclipse-original.svg
+Xcode: https://raw.githubusercontent.com/devicons/devicon/master/icons/xcode/xcode-original.svg
+Chrome: https://raw.githubusercontent.com/devicons/devicon/master/icons/chrome/chrome-original.svg
+GitHub Copilot: https://raw.githubusercontent.com/primer/octicons/main/icons/copilot-24.svg

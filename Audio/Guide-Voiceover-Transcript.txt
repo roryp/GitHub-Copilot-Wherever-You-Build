@@ -1,0 +1,13 @@
+00–06s | Developers work across many tools. GitHub Copilot meets them wherever they are.
+
+06–17s | In JetBrains, GitHub Copilot brings powerful agentic experience with Copilot Fusion to tackle complex development tasks.
+
+17–25s | Personalize your experience with custom agents, skills, and the tools you rely on.
+
+25–33s | Keep your work moving with connected sessions across Copilot experiences.
+
+33–43s | Whether you're building enterprise Java apps in Eclipse or creating your next app in Xcode, Copilot is right there with you.
+
+43–54s | And it goes beyond the editor, too. Connect Copilot to your browser to navigate your application, try it as a user, and see what works.
+
+Leading into 54–60s | From your first edit to your final check, it's one Copilot across the tools you love. Wherever you build.
