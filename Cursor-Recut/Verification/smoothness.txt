@@ -1,0 +1,16 @@
+Opening tail (3.0-6.0 master): frames=90 max per-frame displacement in output (pointer+camera)=41.4px, pointer-only (1080p units)=41.4px, jumps at cuts=[]
+Fusion: frames=330 max per-frame displacement in output (pointer+camera)=44.6px, pointer-only (1080p units)=44.6px, jumps at cuts=[(12.0, 0), (13.6, 0), (15.6, 236)]
+Customizations: frames=240 max per-frame displacement in output (pointer+camera)=21.2px, pointer-only (1080p units)=21.2px, jumps at cuts=[(20.0, 287), (21.7, 30), (23.4, 103)]
+Handoff: frames=231 max per-frame displacement in output (pointer+camera)=113.1px, pointer-only (1080p units)=113.1px, jumps at cuts=[(29.0, 206)]
+Eclipse: frames=271 max per-frame displacement in output (pointer+camera)=54.1px, pointer-only (1080p units)=55.1px, jumps at cuts=[(35.7, 256), (38.77, 295)]
+Boundary checks (take-time windows include the dissolve handles):
+  Opening -> Fusion at 6.000s: outgoing C (2726, 160) moving=True; incoming F5 (2812, 2006) moving=False
+  Fusion -> Customizations at 17.000s: outgoing F5 (2660, 1750) moving=False; incoming C4 (1481, 915) moving=False
+  Customizations -> Handoff at 25.000s: outgoing C4 (1080, 940) moving=False; incoming H (3112, 1942) moving=False
+  Handoff -> Eclipse at 32.700s: outgoing H4 (300, 760) moving=False; incoming E4 (2300, 760) moving=False
+  Eclipse -> Xcode (James's footage) at 41.733s: outgoing E4 (3225, 1062) moving=False; incoming None None moving=None
+Opening tail (3.0-6.0 master): velocity spikes=none; direction reversals (zig-zag)=none
+Fusion: velocity spikes=none; direction reversals (zig-zag)=none
+Customizations: velocity spikes=none; direction reversals (zig-zag)=none
+Handoff: velocity spikes=none; direction reversals (zig-zag)=none
+Eclipse: velocity spikes=none; direction reversals (zig-zag)=none
