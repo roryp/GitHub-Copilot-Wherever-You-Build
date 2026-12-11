@@ -1,0 +1,8 @@
+Scene,In frame,Out frame (exclusive),FPS
+Opening,0,180,30
+Fusion,180,510,30
+Customizations,510,750,30
+Session Continuity,750,981,30
+Eclipse,981,1252,30
+Xcode,1252,1620,30
+Closing,1620,1800,30
