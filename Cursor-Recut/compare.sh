@@ -1,7 +1,7 @@
 #!/bin/bash
-cd /workspace/wyb-recut; mkdir -p verify compare
+cd /workspace/wyb-recut; rm -rf verify/*.png compare; mkdir -p verify compare
 N=Cursor-Recut/Narrated.mp4; OLD=/workspace/wyb-src/Latest/Narrated.mp4
-declare -A S=( [1-Opening]="1.5 4.5" [2-Fusion]="7.5 11 15.5" [3-Customizations]="18.5 22 24.5" [4-Handoff]="27 31" [5-Eclipse]="34 37.5 41" [6-Xcode]="45 50" [7-Closing]="57" )
+declare -A S=( [1-Opening]="1.5 4.5" [2-Fusion]="6.2 7.2 8.5 9.5 12.5 16" [3-Customizations]="18.5 19.5 22 24.5" [4-Handoff]="27 31" [5-Eclipse]="34 37 40 41.6" [6-Xcode]="45 50" [7-Closing]="57" )
 for k in "${!S[@]}"; do i=0; inputs=""
  for t in ${S[$k]}; do
   ffmpeg -v error -y -ss $t -i $N -frames:v 1 verify/${k}_${t}s.png
